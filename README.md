@@ -48,7 +48,7 @@
 
 **Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github&theme=light" />
+  <img src="https://skillicons.dev/icons?i=vscode,idea,git,github&theme=light" />
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
 </p>
 
