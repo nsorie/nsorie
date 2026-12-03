@@ -32,7 +32,7 @@
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=php,js,py,html,css&theme=light" />
+  <img src="https://skillicons.dev/icons?i=php,java,js,py,html,css&theme=light" />
 </p>
 
 **Frameworks and libraries**
