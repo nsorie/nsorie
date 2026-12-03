@@ -43,7 +43,7 @@
 
 **Databases**
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql&theme=light" />
+  <img src="https://skillicons.dev/icons?i=mysql,supabase&theme=light" />
 </p>
 
 **Tools**
@@ -54,7 +54,7 @@
 
 **Exploring next** 🌱
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,supabase,mongodb&theme=light" />
+  <img src="https://skillicons.dev/icons?i=docker,mongodb&theme=light" />
 </p>
 
 ---
