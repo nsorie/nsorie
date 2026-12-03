@@ -74,31 +74,10 @@
 
 <!-- <img src="path/to/screenshot.gif" alt="SiteSketch preview" width="600" /> -->
 
----
-
-### 🎀 More projects
-
-| Project | Description |
-|---|---|
-| [**inventory-ai**](link-here) | Smart stock tracking with AI |
-| [**portfolio**](link-here) | My little corner of the web |
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=false&bg_color=FFF0F5&title_color=D4537E&text_color=72243E&icon_color=ED93B1&border_color=F4C0D1" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&bg_color=FFF0F5&title_color=D4537E&text_color=72243E&border_color=F4C0D1" />
-</p>
-
----
-
 ### 💌 Let's connect
 
 <p align="center">
-  <a href="mailto:your-email-here"><img src="https://img.shields.io/badge/Email-F4C0D1?style=for-the-badge&logo=gmail&logoColor=72243E" /></a>
-  <a href="your-linkedin-link"><img src="https://img.shields.io/badge/LinkedIn-CECBF6?style=for-the-badge&logo=linkedin&logoColor=3C3489" /></a>
+  <a href="https://instagram.com/nsorie"><img src="https://img.shields.io/badge/Instagram-@nsorie-F4C0D1?style=for-the-badge&logo=instagram&logoColor=72243E" /></a>
 </p>
 
 <!-- Animated footer -->
