@@ -77,7 +77,7 @@
 ### 💌 Let's connect
 
 <p align="center">
-  <a href="[https://instagram.com/nsorie](https://www.instagram.com/nsoriee/)"><img src="https://img.shields.io/badge/Instagram-@nsorie-F4C0D1?style=for-the-badge&logo=instagram&logoColor=72243E" /></a>
+  <a href="https://www.instagram.com/nsoriee/"><img src="https://img.shields.io/badge/Instagram-@nsorie-F4C0D1?style=for-the-badge&logo=instagram&logoColor=72243E" /></a>
 </p>
 
 <!-- Animated footer -->
